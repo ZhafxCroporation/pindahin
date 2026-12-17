@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+target/
+src-tauri/target/
+pindahin-core/target/
+.pindahin-data/
+.playwright-cli/
+*.exe
+*.msi
+*.pdb
+.DS_Store
+*.log
+.env*
+!.env.example

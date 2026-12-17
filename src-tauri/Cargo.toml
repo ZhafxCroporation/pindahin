@@ -1,0 +1,21 @@
+[package]
+name = "pindahin"
+version = "0.1.0"
+description = "Transfer file WiFi lokal antara iPhone (iOS Shortcuts) dan PC Windows"
+authors = ["Pindahin"]
+edition = "2021"
+
+[lib]
+name = "pindahin_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+pindahin-core = { path = "../pindahin-core" }
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+uuid = { version = "1", features = ["v4"] }

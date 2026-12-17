@@ -1,0 +1,6 @@
+{
+  "name": "Pindahin",
+  "description": "Transfer file antara iPhone dan PC lewat WiFi lokal menggunakan iOS Shortcuts tanpa aplikasi tambahan di iPhone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
